@@ -3,7 +3,7 @@ import Foundation
 /// The Live speaker and brain prompts, assembled on the phone from the bundled `prompts/` text
 /// and the per-user facts `LiveSessionSetup` decides.
 enum LivePrompt {
-    static let speakerModel = "gpt-live-1"
+    static let speakerModel = "gpt-live-1.1"
     static let brainModel = "gpt-5.6-luna"
     static let voice = "marin"
 
