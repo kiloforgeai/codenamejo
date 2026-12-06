@@ -1052,7 +1052,7 @@ final class LiveSessionAdapter {
             for payload in outbox { wire(payload) }
             outbox.removeAll()
             emit(.connected)
-            emit(.event(.sessionCreated(model: "gpt-live-1")))
+            emit(.event(.sessionCreated(model: LivePrompt.speakerModel)))
             emit(.event(.mcpToolsListed))
         case "session.delegation.created":
             if let delegation = event["delegation"] as? [String: Any], let id = delegation["id"] as? String {

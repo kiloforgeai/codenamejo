@@ -21,7 +21,7 @@ with a watchOS companion and an iPhone Live Activity.
 
 | Piece | Where it runs |
 |---|---|
-| Voice session (`gpt-live-1`) and the reasoning model behind it (`gpt-5.6-luna`) | OpenAI, called straight from the device with your API key |
+| Voice session (`gpt-live-1.1`) and the reasoning model behind it (`gpt-5.6-luna`) | OpenAI, called straight from the device with your API key |
 | Gmail and Calendar reads and writes | The device, calling Google's APIs directly |
 | Ranking your mail by importance, email summaries, per-category playbooks | The device, which asks OpenAI on your key |
 | The mail queue, profiles, history, settings | The device's local database |
@@ -66,7 +66,7 @@ None of them goes through any server of ours.
 - An iPhone on iOS 26.4 or later, or an Apple Silicon Mac on macOS 26.4 or later.
 - A Mac with Xcode 27 or later and [XcodeGen](https://github.com/yonaskolb/XcodeGen)
   (`brew install xcodegen`).
-- An OpenAI API key whose project can use `gpt-live-1`, `gpt-5.6-luna` and `gpt-6-luna`.
+- An OpenAI API key whose project can use `gpt-live-1.1`, `gpt-5.6-luna` and `gpt-6-luna`.
 - An Apple ID. A free one works, with Apple's limits: the app has to be reinstalled from
   Xcode every 7 days.
 
